@@ -1,0 +1,758 @@
+﻿title,year,ai_type,application,q1,q2,q3,q4,q5,q6,q7,total_score,quality_grade
+A Dual-Model Framework for Fault Detection in Industrial Equipment: Anomaly Detection and Trend Monitoring with Large Language Models,2025,LLM,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Automatic analysis and anomaly detection technology of intelligent operation and maintenance log integrated with natural language processing,2025,NLP,Anomaly Detection,1,0,1,1,1,0,0,4,Medium
+BearLLM: A Prior Knowledge-Enhanced Bearing Health Management Framework with Unified Vibration Signal Representation,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+DAWN: Dimension-aware graph contrastive learning for few-shot dissolved gas analysis,2026,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Lightweight BERT-Based Framework for Automated Severity Classification of Power Equipment Defects,2025,Transformer,Prediction,1,0,1,0,1,0,0,3,Medium
+Seeing is Fixing: Cross-Modal Reasoning with Multimodal LLMs for Visual Software Issue Repair,2025,LLM,Fault Detection,1,0,0,0,1,0,1,3,Medium
+Switchgear Health Monitoring Based on Ripplenet and Knowledge Graph,2025,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Time-Series Signal Completion and Denoising Techniques for Multimodal Large Models in Time-Series-Text Integration,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Real-Time LLM-MCP-Based Fault Detection Framework for Two-Wheeled Self-Balancing Robot,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Hybrid Ensemble Learning Model Combining BERT and CNN for Predicting Urban Rail Transit Accident Consequences,2025,Transformer,Prediction,1,0,1,0,0,0,0,2,Low
+Chinese Named Entity Recognition of Transformer Bushing Faults Based on ALBERT-BiLSTM-CRF,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Graph-Augmented Fault Diagnosis in Power Systems with Imbalanced Text Data: A Knowledge Extraction and Agent-Based Reasoning Framework,2026,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Scalable Anomaly Detection in Cloud Logs with Sparse Transformer,2025,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Towards Efficient Field Service Engineering for Powertrains via LLM-generated Knowledge Graphs,2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Transformer-Based Multi-Label Classification for Code Smell Detection in Software Engineering,2025,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Transformer Fault Diagnosis System Based on Fusion of Knowledge Graph and Large Language Model,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Knowledge Graph-Assisted Operation and Maintenance Decision-Making Approach for Virtual Entities of Railway Turnout Equipment,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A Generative AI Copilot for Supporting Plant Maintenance Operations in a Steel Plant,2025,LLM,Other,1,0,0,0,0,0,1,2,Low
+LLM4VC: Harnessing Large Language Models for Virtual Commissioning of IEC 61499 Automation Systems,2025,LLM,Fault Detection,1,0,0,1,0,0,1,3,Medium
+Implementation of a Word Prediction Model Using LSTM Neural Network with Optimization Strategies,2025,NLP,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Hybrid multi-encoder transformer and case-based reasoning for intelligent decision support in high-speed railway vehicle maintenance,2025,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Monitoring Sensor Prediction of Power Transformer Based on Domain Specific Large Language Model: An Experimental Case Study,2025,LLM,Prediction,1,0,0,0,1,0,0,2,Low
+Large language model-based fault diagnosis for lithium-ion batteries in cloud-edge systems,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Digital Transformation in Power Transformer O&M: Critical Technologies for Multi-Source Heterogeneous Data Lifecycle Processing,2025,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Railway Signal Fault Diagnosis using Few-Shot Learning with Knowledge-Aware Prototype Enhancement,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Prompting is Helpful: Automated Deep Learning Framework Bug Replay with Large Language Models,2025,LLM,Fault Detection,1,0,0,0,1,0,1,3,Medium
+Named Entity Recognition of After-Sales Maintenance Data for New Energy Vehicle Controllers Based on an Improved BERT-BiLSTMCRF Algorithm,2025,Transformer,Fault Detection,1,0,1,1,1,1,0,5,High
+Development of Transformer Oil Filtration Digital Monitoring Device,2025,Transformer,Other,1,0,0,0,1,0,0,2,Low
+Enhancing Issue Labeling in Open-source Projects,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Named Entity Recognition for Automotive Fault Domain Based on Adaptive Transformer,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A Framework for Selecting the Optimal NLP Solution for Classification Tasks in Industry 4.0 Based on Data and Business Constraints,2025,NLP,Other,1,0,1,0,0,0,1,3,Medium
+LogCTBL: a hybrid deep learning model for log-based anomaly detection,2025,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Minor fault diagnosis of lithium battery in an energy storage system based on multi-modal feature fusion aware transformer,2025,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+LEMAD: LLM-Empowered Multi-Agent System for Anomaly Detection in Power Grid Services,2025,LLM,Anomaly Detection,1,0,1,1,1,0,1,5,High
+Deep learning-driven multi-level data fusion framework for predictive maintenance and structural health monitoring of concrete bridge decks,2025,Transformer,Decision Support,1,0,1,1,1,0,0,4,Medium
+A Commit Classification Framework Incorporated With Prompt Tuning and External Knowledge,2025,Transformer,Decision Support,1,0,1,0,1,0,0,3,Medium
+LogUpdater: Automated Detection and Repair of Specific Defects in Logging Statements,2025,LLM,Other,0,0,1,0,0,0,1,2,Low
+Rapid online detection of dissolved acetylene in transformer oil by photoacoustic spectroscopy and membrane degassing,2025,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Semantic and Engineering-Based Embedding for Classification List Development,2026,Transformer,Text Summarization,1,0,1,0,0,1,1,4,Medium
+Multi-Source Data Fusion-Based Pretraining Method for Power Equipment Time-Series-Text Multimodal Large Models,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+GELog: A GPT-Enhanced Log Representation Method for Anomaly Detection,2025,LLM,Anomaly Detection,1,0,0,1,1,0,0,3,Medium
+Domain Knowledge Graph Construction and Troubleshooting Method for Intelligent Diagnosis of Power Transformer Defects,2025,Transformer,Diagnosis,1,0,1,0,1,0,1,4,Medium
+LLM-Based Anomaly Detection and Semantic Classification for IT Operations (ITOps) Logs,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Bayesian cooperative probabilistic Transformer for remaining useful life prediction with uncertainty estimation in industrial equipment,2025,Transformer,Prediction,1,1,1,1,1,0,1,6,High
+Data-efficient classification of road inspection texts with a semantic similarity criterion,2025,LLM,Other,1,0,1,0,1,0,0,3,Medium
+A Substation Automation System Architecture for Migrating From Decentralized to Centralized Protection and Control in Smart Substations,2025,Transformer,Fault Detection,1,0,0,0,0,0,1,2,Low
+AI-Based Versatile Troubleshooting Guide for System of Systems in Aircraft,2025,LLM,Fault Detection,1,0,0,0,0,0,0,1,Low
+Leveraging Large Language Models for Anomaly Detection in Microservices Architectures,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Transient analysis of temporary overvoltage and cable faults in underground medium voltage systems,2025,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+The Interpretable Reasoning and Intelligent Decision-Making Based on Event Knowledge Graph With LLMs in Fault Diagnosis Scenarios,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+A dual-channel converter valve fault prediction model based on attention-LSTM and LLM agent,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Construction and Application of Knowledge Graph of Transformer Bushing Faults Based on Cross-modal Data; [基于跨模态数据的变压器套管故障知识图谱构建与应用],2025,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+A Fault Diagnosis Framework for Waterjet Propulsion Pump Based on Supervised Autoencoder and Large Language Model,2025,LLM,Fault Detection,1,0,1,1,1,1,1,6,High
+Defect text recognition and condition assessment method of power equipment based on BERT-BiLSTM,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Twin Network Approach for Multifault Classification in Power Transformers Using Enriched Features and Zero Synthetic Data,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+BTAL: An imbalance software bug report triage approach based on BERT-TextCNN,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Supporting facility maintenance decision-making under imbalanced work orders using natural language processing and interpretable machine learning,2026,NLP,Decision Support,0,0,1,0,0,0,1,2,Low
+Industrial automation anomaly detection based on BERT and edge sensor computing,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Enhancement Report Approval Prediction: A Comparative Study of Large Language Models,2025,LLM,Prediction,1,0,1,0,1,0,1,4,Medium
+Differences Between Research Log Datasets and Development Field Logs and the Creation of the Complexity Evaluation Index,2025,Transformer,Anomaly Detection,1,0,1,1,1,0,1,5,High
+Textual Embedding Optimised CCLLM Model for Work Order Text Classification in Smart Grid,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Towards generalizable fault diagnosis via LLM-driven hierarchical cross-modal alignment,2026,LLM,Fault Detection,1,0,1,1,1,1,0,5,High
+"Trustable AI Framework for Intelligent Meter Monitoring: A Multi-Agent, LLM-Driven Approach",2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+"Do Stop Words Matter in Bug Report Analysis? Empirical Findings Using Deep Learning Models Across Duplicate, Severity, and Priority Classification",2025,Transformer,Prediction,1,0,1,0,1,0,1,4,Medium
+Optimization of Large Language Models with Multimodal Data Training for Fault Diagnosis in Wind Turbine Systems,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Exploiting the Feature Space Structures of KNN and OPF Algorithms for Identification of Incipient Faults in Power Transformers,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Intent Based E2E Automated Test Case Generation for Web Applications Using LLM,2025,LLM,Fault Detection,1,0,0,1,1,0,0,3,Medium
+LogAL-Prefix: Parameter-Efficient Log Anomaly Detection Based on Active Learning and Prefix,2025,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+AI-Driven Multi-Agent Systems for Automated Regulatory Analysis of Crypto Projects,2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+A Preliminary Systematic Review on LLM-Based System Assurance: Is Generative AI All You Need?,2025,LLM,Other,1,0,0,0,0,0,0,1,Low
+Hybrid AI and LLM-Enabled Agent-Based Real-Time Decision Support Architecture for Industrial Batch Processes: A Clean-in-Place Case Study,2026,LLM,Decision Support,1,0,1,1,1,1,1,6,High
+PV Module Fault Diagnosis Based on I–V Curve Deformation Characteristics and Computer Vision,2026,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Large model assisted gas-insulated switchgear PD abnormal pattern recognition and prediction optimization algorithm,2026,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+EV Powertrain Systems Diagnostics & Prognostics Utilizing AI & ML (LLM) Based Approach,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Multi-Source Data Fusion-Based Synthesis and Correlation Analysis of Power Grid Equipment Events,2025,Transformer,Diagnosis,1,0,1,0,1,0,1,4,Medium
+A multimodal framework for patent survival and commercialization prediction,2026,Transformer,Prediction,1,0,1,0,1,1,0,4,Medium
+HAMS: an AI-driven framework for real-time failure detection in HPC system logs,2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+A systematic procedure for the analysis of maintenance reports based on a taxonomy and BERT attention mechanism,2025,Transformer,Decision Support,1,0,1,0,1,0,0,3,Medium
+A Deconfounded Model for Fault Diagnosis and Retrieval of Fault Texts,2026,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+LLM-Empowered Scriptless Functional Testing,2025,LLM,Other,1,0,0,0,1,0,0,2,Low
+Short-circuit Stress Analysis and Evaluation of 500kV Transformer Windings,2025,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Adaptive fault diagnosis of railway vehicle on-board controller with large language models,2025,LLM,Fault Detection,1,0,0,1,0,0,0,2,Low
+Neural Text Generation for Simulated Fault Diagnosis Scenarios in Renewable Energy Education,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Environmental Degradation Prediction of Coating Materials Based on FT-Transformer,2025,Transformer,Prediction,1,0,1,1,1,0,0,4,Medium
+Transformer partial discharge fault waveform recognition method based on MDW-YOLO,2026,Transformer,Fault Detection,1,0,1,0,1,1,0,4,Medium
+COSMosFL: Ensemble of Small Language Models for Fault Localisation,2025,LLM,Fault Detection,0,0,1,0,1,0,0,2,Low
+Empirical Analysis of LLMDPP: Advancing Log Parsing in the LLM Era,2025,LLM,Other,1,0,1,0,1,0,0,3,Medium
+A Multi-Strategy Retrieval-Augmented Generation Approach for Enhancing Network Management,2025,LLM,Other,1,0,0,0,0,0,1,2,Low
+Benchmarking and validation of prompting techniques for AI-assisted industrial PLC programming,2026,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Generative AI for Intelligent Manufacturing Virtual Assistants in the Semiconductor Industry,2025,LLM,Decision Support,1,0,1,1,1,0,0,4,Medium
+A Defect Detection and Early Warning System for Transmission Line Insulators Based on the Integration of Lightweight YOLOv11 and Large Language Model,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Real-Time Topology-Aware Log-Metric Correlation for LLM-based Root Cause Analysis in Distributed Systems,2026,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+LLM-Enhanced Test Case Prioritization for Complex Software Systems,2025,LLM,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Entity Recognition Systems for Structuring Database in Industrial Robot Maintenance Education,2025,NLP,Fault Detection,0,0,1,0,1,0,1,3,Medium
+Multisource Knowledge Retrieval Augmented LLM-based Fault Diagnosis Method for Traction Drive Systems,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Intelligent Fault Mode Extraction Method for New Energy Vehicles Based on Large Language Models,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Near-Closed-Loop-Control in PV Manufacturing with Centralized Reasoning Agent: LLM and Semantic Kernel based Implementation,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+STL-LLM: A seasonal-trend decomposition-enhanced large language model for battery capacity aging trajectory prediction,2026,LLM,Prediction,1,0,1,1,1,0,0,4,Medium
+Application of Multi-Level Log Management and Analysis System in Large-Scale Microservice Architectures,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+An Aircraft Fault Domain Named Entity Recognition Method Based on BERT and Multi-Head Attention,2026,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+A Pipeline for Automating Specification Extraction and Symbols Mapping in Single Line Diagrams Using Deep Learning and LLMs,2025,LLM,Other,1,0,0,0,0,0,0,1,Low
+Leveraging Large Language Models and Deep Learning for Construction Work Zone Intrusion Risk Assessment,2025,NLP,Other,1,0,1,0,1,0,0,3,Medium
+CONKER: CONtrastive knowledge enhanced retrieval for app review bug classification,2026,Transformer,Decision Support,1,0,1,0,1,1,0,4,Medium
+Improvement and Strengthening Method for Local Structure of UHV Converter Oil Tank for Defence Against High-Energy Arc Faults,2025,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+AI-Powered Intelligent System through context aware log scrutiny for Anomaly detection,2026,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+DeepARTS: A Graph-Transformer Continual Learning Framework for Adaptive Regression Test Sequence Recommendation,2026,Transformer,Fault Detection,1,0,1,1,1,1,0,5,High
+Analysis of Transformer Bushing Insulation Failure: A Case Study of Trafo#2 at Kasihjatim Substation,2025,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+Leveraging Large Language Model for Intelligent Log Processing and Autonomous Debugging in Cloud AI Platforms,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Design and Research of an Intelligent AI Diagnostic System for Power Grid Faults,2025,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+An LLM-Assisted Prognostics and Health Management Framework for Rapid-Start Scenarios,2025,LLM,Fault Detection,1,1,1,1,1,0,0,5,High
+An Experience Report on Leveraging LLMs for GUI Generation: Automating Coding to Prioritise Creativity,2025,LLM,Other,1,0,1,1,0,0,0,3,Medium
+Using a Large Language Model for Accurate Technical Language Generation in the Predictive Maintenance of Circulating Water Systems in Nuclear Power Plants,2025,LLM,Diagnosis,1,0,1,1,0,0,1,4,Medium
+A hybrid transformer framework with receptive field context aggregation and learnable basis functions for road crack detection,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Development of Autonomous Failure Maintenance System for Semiconductor Manufacturing,2025,LLM,Fault Detection,1,0,0,1,0,0,1,3,Medium
+Comparing Machine Learning and Deep Learning Models With Attention Mechanisms for Multiple Source Code Authorship Attribution,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+An enhanced interpretation approach for similarity analysis of process alarm floods based on event log encoding and multilevel alarm method,2026,NLP,Fault Detection,1,0,1,1,1,0,1,5,High
+A User-Centered Classification Approach to Prioritization of User Reviews for Software Maintenance,2026,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Can We Enhance Bug Report Quality Using LLMs?: An Empirical Study of LLM-Based Bug Report Generation,2025,LLM,Other,1,0,1,0,1,0,1,4,Medium
+Multimodal fusion method based on improved Gramian Angular Difference Field and WMCA mechanism: Applications to pipeline leakage detection,2026,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Construction of Knowledge Graph in the power Field Based on Language model,2025,Transformer,Decision Support,1,0,1,0,1,0,1,4,Medium
+IIoT-enabled digital twin for legacy and smart factory machines with LLM integration,2025,LLM,Fault Detection,1,0,0,0,0,0,1,2,Low
+A Zero-Shot Fault Diagnosis Framework for Chillers Based on Sentence-Level Text Attributes,2025,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Rethinking Shallow and Deep Learnings for Transformer Dissolved Gas Analysis: A Review,2025,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Edge Computing Powered Embedded Vision System for Real-Time Industrial Automation and Fault Detection,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+AetherLog: Log-based Root Cause Analysis by Integrating Large Language Models with Knowledge Graphs,2025,LLM,Fault Detection,1,0,1,1,1,1,1,6,High
+Design and Implementation of a Dual-Interface Intelligent Assistant for openEuler with NLP-Powered Terminal Support,2025,NLP,Other,0,0,1,0,1,0,0,2,Low
+DefectGPT: An Automatic Retrieval-Augmented Framework for Digital Twin-Based Defect Information Management and Analytics,2025,LLM,Decision Support,1,0,1,0,0,0,0,2,Low
+Local self-verified chain-of-thought and preference alignment: a two-stage ReVCoT-DPO fine-tuning framework for system log fault diagnosis,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Bug report severity prediction based on text embedding via graph transformer,2026,Transformer,Prediction,1,0,1,0,1,0,0,3,Medium
+Research on sintering machine trolley wheel sway detection based on video sequence modeling,2026,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Complex System Diagnostics Using LLM-Informed Models and Knowledge Graphs,2025,LLM,Fault Detection,1,0,1,0,0,0,0,2,Low
+An NLP-Based Extraction and Display Method for Augmented Maintenance Information,2025,NLP,Other,1,0,1,0,0,0,1,3,Medium
+LLM-LADE: Large language model-based log anomaly detection with explanation,2025,LLM,Fault Detection,1,1,0,1,1,0,0,4,Medium
+Automated vehicle fault diagnosis and report generation using hybrid machine learning with multi-step RAG approach,2025,LLM,Fault Detection,1,0,1,1,0,0,1,4,Medium
+Benchmarking Large Language Models for Root Cause Analysis in Train Control Software Testing,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+A Smart Cyber-Physical System Combining Large Language Models (LLMs) and Augmented Reality (AR) to Enhance Human Building Interaction during Building Operations and Maintenance Procedures,2025,LLM,Decision Support,1,0,1,0,1,0,0,3,Medium
+Aircraft Fault Knowledge Graph Construction Based on Large Language Model Incorporating Chinese Airworthiness Knowledge,2026,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+"AI agent-based virtual model development, diagnosis, and calibration for building digital twins",2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Building a Wastewater Network Graph and Detecting Anomalies from Inspection Videos,2025,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+WT-Fault-LLM:Knowledge Graph Enhanced Large Model for Wind-turbine Faults,2025,LLM,Fault Detection,1,1,1,1,0,0,1,5,High
+COMPREHENSIVE ANALYSIS OF AVIATION MAINTENANCE TEXT REPORTS USING NATURAL LANGUAGE PROCESSING METHODS; [Комплексний аналіз текстових звітів про авіаційне технічне обслуговування із використанням методів обробки природної мови],2025,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Design and Development of an Intelligent Student Work Management Platform Using the B/S Model and FT Transformer Architecture,2025,Transformer,Decision Support,1,0,1,0,1,0,0,3,Medium
+On the Fault Sensitivity of Natural Language Embeddings Computation,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Lexical-Prior-Free Planning: A Symbol-Agnostic Pipeline that Enables LLMs and LRMs to Plan under Obfuscated Interfaces,2026,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Enhanced Duplicate Bug Report Detection in Anonymized Environments: A Parallelized Multi-Task Learning Framework,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Wind Turbines Fault Detection based on TabTransformer,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+"Generative artificial intelligence in construction: A Delphi approach, framework, and case study",2025,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Research on maintenance strategy generation of substation equipment based on large model retrieval enhancement technology,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Power grid fault diagnosis based on an improved BERT model,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Enhanced RoBERTaSN Model for Industrial IoT Text Similarity Analysis in Smart Manufacturing Systems,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Fault Diagnosis Method of Rail Transmit Communication Equipment Based on Text Classification,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+TKAN: a novel method for bearing fault diagnosis in noisy environments,2025,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Fault Diagnosis in Internal Combustion Engines Using Artificial Intelligence Predictive Models,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Knowledge-guided multimodal LLM with mixture-of-experts for interpretable defect detection and fault diagnosis: An industrial AI copilot,2026,LLM,Fault Detection,1,0,1,1,1,1,1,6,High
+Analyzing Hybrid Feature Representations for Improved Multiclass Bug Severity Classification,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Research and design of intelligent fault diagnosis and maintenance system based on large modeling,2025,NLP,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Hybrid LSTM-Transformer Model for Anomaly Detection: Unraveling Hidden Patterns in Complex Data,2025,Transformer,Anomaly Detection,1,1,1,1,1,1,1,7,High
+Research on On-Site Intelligent Detection Technology of Voltage Transformers Based on HarmonyOS Architecture,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+A PI-Dual-STGCN Fault Diagnosis Model Based on the SHAP-LLM Joint Explanation Framework,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Research on Large Model Fine-Tuning and Edge Deployment Mechanisms in Power Scenarios,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Bash command comment generation via multi-scale heterogeneous feature fusion,2025,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+Prompting large language models based on semantic schema for text-to-Cypher transformation towards domain Q&A,2025,LLM,Other,1,0,1,1,1,0,1,5,High
+RegCheck-Hybrid: A Hybrid Rule-LLM Framework for Automated Multi-modal Fire Code Compliance Checking,2025,LLM,Other,1,0,1,1,1,0,1,5,High
+MAVL-DRL: Multimodal foundation using multi-agent deep reinforcement learning for intelligent predictive maintenance of wind turbine energy systems,2026,Transformer,Decision Support,1,0,1,1,1,0,1,5,High
+Towards Leveraging Large Language Model Summaries for Topic Modeling in Source Code,2025,LLM,Other,1,0,0,0,1,0,0,2,Low
+Information Retrieval From Software Specifications Using Hybrid Semantic and Syntactic Analysis,2025,LLM,Decision Support,1,0,1,1,1,0,0,4,Medium
+"A Resilient, Multi-Layered RAG Framework for High-Fidelity Retrieval in Complex Technical Manuals",2025,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Enhancing multi-document summarization with hybrid convolutional recurrent neural networks for efficient information extraction,2026,LLM,Decision Support,1,0,1,0,1,0,0,3,Medium
+FlexFL: Flexible and Effective Fault Localization With Open-Source Large Language Models,2025,LLM,Fault Detection,1,0,0,0,1,0,0,2,Low
+Performance Assessment of Deep Learning Models for Aerial Image-Based Solar Panel Fault Classification,2026,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+FD-Zero framework: LLM-based diagnosis framework for zero-shot mechanical time-domain signals,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+MVALD: Multi-View Learning Based Log Anomaly Detection Method,2025,Transformer,Anomaly Detection,1,1,1,1,1,0,0,5,High
+Align knowledge with time-series: Cross-modal domain knowledge activation for LLM-enabled zero-shot fault diagnosis,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+The Semantic Fusion Communication Method for Heterogeneous Security Events Based on Generative Adversarial Networks,2025,Transformer,Other,1,0,0,0,0,0,0,1,Low
+HMTEF-DKG: A METHOD FOR BUILDING A DOMAIN KNOWLEDGE GRAPH FOR HIGH-SPEED MAGLEV TRAIN EQUIPMENT FAULTS,2025,LLM,Fault Detection,1,0,1,0,0,0,1,3,Medium
+"RAPID MODEL ADAPTATION OF CODE-SWITCHING ASR IN LOW-RESOURCE, HIGH-NOISE INDUSTRIAL DOMAINS",2025,LLM,Other,1,0,1,0,1,0,1,4,Medium
+Long-term transient signal monitoring at inductive load switching with VCB – objectives and rst experiences,2025,Transformer,Text Summarization,1,0,0,0,1,0,0,2,Low
+Responsible Workload Sequence Anomaly Detection with Bi-View Feature Fusion,2025,Transformer,Anomaly Detection,1,1,1,1,1,0,0,5,High
+Demo: Real-Time Collective Communication Log Analyzer for Distributed AI/ML Workloads,2025,NLP,Fault Detection,1,0,0,1,0,0,0,2,Low
+Labeling-free RAG-enhanced LLM for intelligent fault diagnosis via reinforcement learning,2026,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Bogie doctor: Automated fault diagnosis in high-speed trains via deep learning-based maintenance log analysis,2025,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+AI at the Core of Smart Grids: Leveraging LLMs for Resilience and Efficiency,2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Named entity recognition for archives based on radial basis function network,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Comparing Few-Shot Learning with LLMs for Efficient Text Classification in Road Maintenance Applications,2025,LLM,Other,1,0,1,1,1,0,1,5,High
+Development of a heat-exchanger performance degradation model by integrating physics-based modeling with an LSTM approach,2026,Transformer,Decision Support,1,0,1,0,0,0,1,3,Medium
+Knowledge Graph-Augmented ERNIE-CNN Method for Risk Assessment in Secondary Power System Operations,2025,Transformer,Decision Support,1,0,1,0,1,0,0,3,Medium
+Towards Practical Defect-Focused Automated Code Review,2025,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+A Multimodal Knowledge Graph Construction and Agent Planning Method for Intelligent Diagnostics in Wind Power,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+LLM-DSaR: LLM-Enhanced Semantic Augmentation for Temporal Knowledge Graph Reasoning,2026,LLM,Prediction,1,0,1,0,1,0,0,3,Medium
+Analysis and auditing of operational data using blockchain and NLP technology,2025,LLM,Other,1,0,1,0,1,0,1,4,Medium
+Characterization and inference of power transformer operation status based on causal events,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+An Intelligent Predictive Resource Management Framework for Cloud-Native Systems Based on Large Language Models,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Fault diagnosis of train control vehicle equipment based on dual-channel feature fusion,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+LLMorpheus: Mutation Testing Using Large Language Models,2025,LLM,Fault Detection,1,0,0,0,1,0,1,3,Medium
+Log-Driven Testing of Microservice Systems with Transformers,2025,Transformer,Fault Detection,1,0,0,0,1,0,1,3,Medium
+Winding Fault Detection in Power Transformers Based on Support Vector Machine and Discrete Wavelet Transform Approach,2025,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+FLARE: Flare Analysis and Regression-based Estimation,2025,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+Enhancing Agile Defect Prediction with Optimized Machine Learning and Feature Selection,2025,Transformer,Prediction,1,0,1,0,1,0,0,3,Medium
+HyLME: Language Model Embeddings with Knowledge Distillation for Robust Predictive Maintenance under Missing Sensor Data,2025,Transformer,Prediction,1,0,1,1,1,0,1,5,High
+BiGRMT: Bidirectional GRU–Recurrent Memory Transformer for Efficient Long-Sequence Anomaly Detection in High-Concurrency Microservices,2025,LLM,Fault Detection,1,1,1,1,1,0,0,5,High
+MSADM: Large Language Model (LLM) Assisted End-to-End Network Health Management Based on Multi-Scale Semanticization,2026,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+VLM-TD: A Visual Language Model for Transmission Defects with Integrated Link Attention,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Innovative Forecasting: “A Transformer Architecture for Enhanced Bridge Condition Prediction”,2025,Transformer,Prediction,1,0,1,1,1,0,1,5,High
+Large Language Model Accelerated Maintenance Insights,2025,LLM,Prediction,1,0,1,1,0,0,0,3,Medium
+LiOScen: Liability-oriented scenario generation from accident reports for the validation of autonomous driving systems,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Retrieval-Augmented Multi-LLM Ensemble for Industrial Part Specification Extraction,2025,LLM,Other,1,0,1,0,1,0,1,4,Medium
+Detecting Incipient Faults in Power Transformers through Hybrid Model of DGA and Machine Learning,2026,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Enhancing semantic search using ontologies: A hybrid information retrieval approach for industrial text,2025,LLM,Decision Support,1,0,0,0,1,0,1,3,Medium
+A Case Study on Fault Type Classification and Action Prediction Using Unstructured Text Data from Automotive Parts Manufacturers,2025,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+"One-Shot Learning, Video-to-Audio Commentary System for Football and/or Soccer Games",2025,Transformer,Other,1,0,1,1,0,0,0,3,Medium
+Research on the Standardization of Electric Power Texts Based on Multitask-Bert and Knowledge Graphs,2025,Transformer,Other,1,0,0,0,1,0,0,2,Low
+Students' Perception of ChatGPT in Software Engineering: Lessons Learned from Five Courses,2025,LLM,Fault Detection,1,0,0,0,0,0,0,1,Low
+Task Assignment AI Assistant: Enhancing Administrative Staff and Fieldworker Efficiency with Reasoning LLMs and Speech Interaction,2025,LLM,Other,1,0,0,0,1,0,1,3,Medium
+T2MFDF: An LLM-Enhanced Multimodal Fault Diagnosis Framework Integrating Time-Series and Textual Data,2025,LLM,Fault Detection,1,1,1,1,1,1,1,7,High
+Maintenance record-enriched machine learning model for pavement international roughness index prediction,2025,Transformer,Prediction,1,0,0,0,1,1,0,3,Medium
+Knowledge-Augmented Zero-Shot Method for Power Equipment Defect Grading with Chain-of-Thought LLMs,2025,LLM,Other,1,0,1,0,1,1,0,4,Medium
+Virtual Mirror Verification of Heterogeneous Data Based on Spatio-Temporal Coupling Graph Convolution Compressed Sensing Model,2026,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+"Logs In, Patches Out: Automated Vulnerability Repair via Tree-of-Thought LLM Analysis",2025,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Robust bearing fault feature extraction using adaptive TVF-FEEMD and HTSCMFE,2026,Transformer,Fault Detection,1,0,1,1,1,1,1,6,High
+A knowledge graphs construction method enhanced by multimodal large language model for industrial equipment operation and maintenance,2025,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Agentic Federated LLMs at the Edge for Promptable Guardrail Inspection with YOLO-E,2025,LLM,Other,1,0,0,0,1,0,0,2,Low
+TG-CUP: A Transformer and GNN-Based Multi-Modal Comment Updating Method,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Automated Daily Production Report Generation for Coal Mine Dispatch Rooms Based on Distil-LLM and Autogen Agents,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Predictive Maintenance MCP: An Open-Source Framework for Bridging Large Language Models and Industrial Condition Monitoring via the Model Context Protocol,2026,LLM,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Design and Research of an AI-Powered Diagnostic System for Industrial Faults,2025,Transformer,Fault Detection,1,0,0,1,0,0,1,3,Medium
+Research on dynamic evaluation model of health state of distribution transformer based on multimodal data fusion,2025,Transformer,Diagnosis,1,0,1,0,1,0,0,3,Medium
+Oil-Immersed Transformer Diagnosis Based on On-Device Large Model with Multimodal Sensing and Retrieval-Augmented Generation,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Automated formal-specification-to-code trace links recovery using multi-dimensional similarity measures,2025,LLM,Other,1,0,1,0,0,0,0,2,Low
+LLM-augmented causal-knowledge heterogeneous graph framework for interpretable reasoning and collaborative knowledge fusion in automotive chip production,2026,LLM,Other,1,0,1,0,1,0,1,4,Medium
+KNOWLEDGE GRAPH-BASED DUAL-MODAL COLLABORATIVE QA FRAMEWORK FOR HYDROPOWER OPERATION AND MAINTENANCE,2025,LLM,Decision Support,1,0,1,0,1,0,0,3,Medium
+A unified LLM-KG framework for low‑annotation urban rail transit signal system operation: knowledge acquisition and dynamic update,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Succinct Aero Engine-KG: A Knowledge Graph Framework for Pre-Retrieval in Fault Diagnosis,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Data-Driven Diagnostic Analysis of an Oil Leakage Incident in a Utility-Scale Distribution Transformer,2025,Transformer,Other,1,0,1,1,1,0,1,5,High
+"TRACS-LLM: LLM-based traffic accident criminal sentencing prediction focusing on imprisonment, probation, and fines",2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+CausaLM-Net: An LLM-guided causal graph and state-space learning framework for fault diagnosis in cloud native 5G base stations,2026,LLM,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Research on Automatic Labeling of Nuclear Power Equipment Operational History Data Based on Large Language Models,2025,LLM,Fault Detection,1,0,0,1,0,0,0,2,Low
+An MCP Tool for Bug Localization by Leveraging Modification Frequencies of Similar Bug Reports,2026,LLM,Other,1,0,1,0,1,0,1,4,Medium
+Construction of a Geological Fault Corpus and Named Entity Recognition,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+LLM-BL: Large Language Models are Zero-Shot Rankers for Bug Localization,2025,LLM,Fault Detection,1,0,0,0,1,0,0,2,Low
+LINEADAPTER: Parameter-Efficient Fine-Tuning for Log Anomaly Detection and Root Cause Analysis,2025,Transformer,Anomaly Detection,1,0,1,1,1,0,1,5,High
+Detection and Alarm of Abnormal Operation and Maintenance Behaviors in Power Systems Based on Multiple Features,2025,Transformer,Anomaly Detection,1,0,1,1,1,0,0,4,Medium
+A Data-Driven Framework for Remaining Useful Life Prediction of Main Power Transformers Using TPE-Optimized CatBoost,2025,Transformer,Prediction,1,0,1,1,1,0,1,5,High
+Predictive Maintenance and Anomaly Detection Using Deep Learning Models on Real-World Server Hard Disk Drive Usage Data,2025,Transformer,Anomaly Detection,1,0,1,1,1,0,1,5,High
+A Transformer-Based Multi-Modal Fault Diagnosis Model for Power Metering Terminals,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+AD-LLM: A Large Language Model-Driven Fault Diagnosis and Analysis System for Power Communication Equipment,2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+A Prompt-Driven Industrial Large Model for Intelligent Operation and Maintenance of High-End Equipment,2025,Transformer,Fault Detection,1,1,1,1,1,1,1,7,High
+Design and Implementation of Agent-Based CNC Fault Diagnosis System,2025,Transformer,Fault Detection,1,0,1,1,1,1,0,5,High
+Elastic Fault-Tolerant Architecture and Performance Verification of Cloud-Native Logging Platform based on CRD and Operator,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+RXF-CBC: a dual-transformer and ensemble-based framework for robust bug categorization and prioritization in imbalanced software repositories,2026,Transformer,Prediction,1,0,1,0,1,1,0,4,Medium
+Automatic Generation of PLC Control Code from Natural Language Requirement Specifications,2025,Transformer,Other,1,0,1,0,0,0,1,3,Medium
+Research on named entity recognition method in ship diesel engine fault field,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Research on innovative methods for converter station operation and maintenance based on knowledge graphs,2025,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Predictive Maintenance of Electrical Distribution Networks Using LSTM-Based Forecasting of Reliability Indicators,2025,NLP,Prediction,1,0,1,1,1,0,1,5,High
+Knowledge-Graph-Centric Architecture for Reliable Fault Diagnosis,2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Impact assessment of geomagnetic induced current neutral blocking devices with power electronics sources on distance relay for 230 kV transmission lines,2026,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Novel Hybrid Algorithm for Investigation of Dissolved Gas Analysis for Alternate Dielectric Fluids of Power Transformer,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Automated Bug Report Classification Using BERT: A Transformer-Based Approach for Efficient Bug Triage in Large-Scale Software Projects,2025,LLM,Other,1,0,1,0,1,0,1,4,Medium
+GALR: Graph-Based Root Cause Localization and LLM-Assisted Recovery for Microservice Systems,2026,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+BERT-LogAnom: Enhancing Log Anomaly Detection with Gated Residual BiLSTM and Dynamic Thresholding,2026,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Research and Development of Police Address-Matching System for City A †,2025,Transformer,Other,1,0,0,0,0,0,0,1,Low
+Multimodal speech-based human-computer interaction in automotive systems with integrated service recommendation,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Intelligent LiDAR Navigation: Leveraging External Information and Semantic Maps with LLM as Copilot,2025,LLM,Other,1,0,0,0,1,0,1,3,Medium
+Enhancing Software Quality Assurance Through Automated Defect Triage,2025,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+A Hierarchical LLM-Based Framework for Heterogeneous Multi-Robot Orchestration in High-Risk Energy Facility Maintenance,2026,LLM,Other,1,0,1,0,1,1,1,5,High
+"Analysis of Transformer Tank Deformation and Rupture, Part 1: Proposal of Analysis Method",2025,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+LLMLoc: A Structure-Aware Retrieval System for Zero-Shot Bug Localization,2025,LLM,Other,1,0,1,0,1,0,1,4,Medium
+Empowered Smart Manufacturing Based on an Intelligent Robotic Workcell Assistant,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Fault Entity Recognition Method of Aviation Processing Module Based on BERT-HDA-CRF,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A topic joint model for knowledge extraction from unstructured maintenance records,2025,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Tyre detection and text recognition pipeline for industrial application,2025,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+Zero-Shot Fault Diagnosis via LLM-Guided Complexity-Aware Fuzzy Boundary Learning,2026,LLM,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Automated Fault Diagnosis in IoT Systems Through Semantic Analysis of Long-Form Textual Data,2025,LLM,Fault Detection,1,0,0,1,0,0,1,3,Medium
+An Intelligent Fault Self-Healing Mechanism for Cloud AI Systems via Integration of Large Language Models and Deep Reinforcement Learning,2025,LLM,Fault Detection,1,0,0,1,1,1,0,4,Medium
+AI assistant for intelligent interaction and route optimization in offshore turbinemaintenance system,2025,LLM,Decision Support,0,0,1,0,0,0,0,1,Low
+Self-Supervised Semantic Learning for Trustworthy Anomaly Detection in 6G-Enabled Smart Grid Communication,2026,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Industrial knowledge-enhanced fault diagnosis method: Integrating LLM and knowledge graph for fault reasoning and maintenance recommendation in CNC machine tools,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Graph-structured data analysis of component failure in autonomous cargo ships based on feature fusion,2026,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Enhancing software requirements classification: a comparative study of deep learning model integration with embedding techniques,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Migrating Code At Scale With LLMs At Google,2025,LLM,Other,1,0,0,0,1,0,0,2,Low
+Power-Q: A Hybrid Screener-Analyst Framework using LLM Agents for Real-Time Grid Monitoring and Diagnostics,2026,LLM,Fault Detection,1,0,0,1,1,0,0,3,Medium
+LLM-Guided Crowdsourced Test Report Clustering,2025,LLM,Other,1,0,1,1,1,0,0,4,Medium
+FusionOM: A Dual-Channel LLM-KG Framework for Intelligent Operations and Maintenance Strategy Generation,2025,LLM,Decision Support,1,0,0,0,1,0,0,2,Low
+Design of Campus Network Intelligent Operation and Maintenance Platform,2025,LLM,Fault Detection,1,0,0,1,0,0,0,2,Low
+Large language models for building energy applications: Opportunities and challenges,2025,LLM,Fault Detection,1,0,0,1,0,0,0,2,Low
+Dissolved Gas Anomaly in Healthy Transformer Oil: Internal Fault Detection Triggered by Abnormal Operation Noise,2025,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+KG-SR-LLM: Knowledge-Guided Semantic Representation and Large Language Model Framework for Cross-Domain Bearing Fault Diagnosis,2025,LLM,Fault Detection,1,0,1,1,1,1,1,6,High
+A Few-Shot Collapsed Transmission Tower Detection Method Combining Large and Small Models in Remote Sensing Image,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Chinese Named Entity Recognition for Bridge Damage and Defects Based on Text Mining and Natural Language Pretraining Models,2025,Transformer,Decision Support,1,0,1,0,1,0,0,3,Medium
+Design of Intelligent Generation System for Power Grid Fault Reports Based on Multi-source Heterogeneous Data Fusion,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Entity Extraction from Power Transformer Maintenance Records Based on MacBERT-BiLSTM-CRF,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Fault Association Semantic Diagnosis Method for Substation Equipment Combining GCN and BERT,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+DefectTwin: When LLM Meets Digital Twin for Railway Defect Inspection,2026,LLM,Other,1,0,1,1,1,0,1,5,High
+LLM-MANUF: An integrated framework of Fine-Tuning large language models for intelligent Decision-Making in manufacturing,2025,LLM,Decision Support,1,0,1,0,1,0,1,4,Medium
+Research on Application of Multimodal Data Integration in Smart Grid Fault Diagnosis,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Deep learning framework with dynamic oscillatory spatial attention for thrust bearing fault diagnosis in podded propulsors,2026,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+MS-CUP: A Multi-Source Code Comment Updating Method,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Research on Intelligent Parsing and Key Parameter Extraction Algorithm of Collaborative Exception Log in Multi-System Environment,2025,NLP,Anomaly Detection,1,0,1,1,1,0,0,4,Medium
+Application of Deep Learning-Based Image Compression Restoration Technology in Power System Unstructured Data Management,2025,Transformer,Decision Support,1,0,1,0,1,0,1,4,Medium
+Enhancing Maintenance Data Analytics: A Novel Failure Mode and Effect Analysis-Natural Language Processing Integration,2025,NLP,Other,1,0,1,0,1,0,1,4,Medium
+Personalized Vehicular Health Diagnosis via Large Language Model,2026,LLM,Fault Detection,1,0,0,0,1,0,0,2,Low
+HIGHMMT: a multi modal intelligent governance framework for the Internet of Things in the power sector,2026,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Knowledge-Based Question Answering System for Hydraulic Hoist Using Large Language Models,2025,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Few-Shot Learning for Structure Extraction from Heterogeneous Log Data,2025,Transformer,Fault Detection,1,0,0,1,0,0,1,3,Medium
+WindDPO: An Optimization Method for Text Rewriting in the Wind Power Industry,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Research on text classification method for metro train control onboard equipment logs based on capsule network,2026,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Enhancing Industrial Data Access with Text-to-SQL using Portuguese LLMs and LangGraph,2025,LLM,Decision Support,1,0,0,0,1,0,1,3,Medium
+Empirical Evaluation of LLMs for Automated Program Fault Localisation,2025,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Power system topology perception and fault identification method combining GNN and BERT,2026,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A Robust Evaluation of Bug Pre-Processing and Classification Logic using NLP Computation with Machine Learning Technique,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Cloud-Based AI Systems: Leveraging Large Language Models for Intelligent Fault Detection and Autonomous Self-Healing,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+PosParser: A Heuristic Online Log Parsing Method Based on Part-of-Speech Tagging,2025,NLP,Other,1,0,1,0,1,0,0,3,Medium
+A novel LLM-based classifier for predicting bug-fixing time in Bug Tracking Systems,2025,LLM,Prediction,1,0,1,0,1,0,1,4,Medium
+Identification Technology of Excitation Inrush Current in Power Transformers Based on Calculated Electromotive Force,2025,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Review of Large Language Model-Based Software Fault Localization Techniques,2025,LLM,Fault Detection,1,0,0,0,1,0,0,2,Low
+A Causal Relation Extraction Model for Power Fault Texts Integrating Causal Prompt Vectors,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Power Inspection Text NER: Integrating BERT with Matrix LSTM,2025,Transformer,Other,1,0,1,0,1,1,0,4,Medium
+Transformer Fault Detection Using DGA Based on IEC Method and KNN Classifiers,2025,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+The Research on Synchronous Fault Diagnosis Method for Camera Based on Knowledge Graph and Large Language Model,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Multimodal Sample Correction Method Based on Large-Model Instruction Enhancement and Knowledge Guidance,2026,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+LOTL-hunter: Detecting multi-stage living-off-the-land attacks in cyber-physical systems using decision fusion techniques with digital twins,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Electrical current visualization sensor based on magneto-electrochromic effect,2022,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+BERT-Based Dual-Channel Power Equipment Defect Text Assessment Model,2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Harnessing Small Models and LLMs: A Key Points Extraction Approach for High-Quality Abstracts in Wireless Network Tuning Logs,2023,LLM,Text Summarization,1,0,1,0,1,0,0,3,Medium
+Low-Voltage Ride through Strategy for MMC with Y/Y Arrangement Transformer under Single-Line-to-Ground Fault,2021,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Early anomaly detection of wind turbine gearbox based on SLFormer neural network,2024,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Log Sequence Anomaly Detection Based on Local Information Extraction and Globally Sparse Transformer Model,2021,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+AutoCom: Automatic comment generation for C code,2021,NLP,Other,1,0,0,0,0,0,0,1,Low
+Natural Language Processing Approaches in Industrial Maintenance: A Systematic Literature Review,2024,NLP,Other,1,0,1,0,1,0,1,4,Medium
+Research on Power Security Control Technology Based on Multimode Data Fusion,2024,Transformer,Decision Support,1,0,1,0,0,0,0,2,Low
+Selection of Architectural Patterns based on Tactics,2022,NLP,Decision Support,1,0,1,0,1,0,0,3,Medium
+SPECTER-Based Transformer Model For Multi-Label Research Paper Classification,2023,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Deep Hybrid Learning Based Fault Diagnosis for Data Communication Systems in Communication-Based Train Control Systems,2022,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Effect of GIC Neutral Blocking Devices (NBDs) on Power Network Ferroresonance in Malaysia,2022,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Preventive maintenance of transformer health index through stray gassing: A case study,2021,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+KeyTitle: towards better bug report title generation by keywords planning,2024,Transformer,Decision Support,1,0,1,0,1,0,1,4,Medium
+Advanced Open-Set Fault Diagnosis in Power Grids via Text-Image Matching,2024,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+An ontology for maintenance activities and its application to data quality,2024,NLP,Other,1,0,1,0,0,0,1,3,Medium
+A transformer-based image detection method for grassland situation of alpine meadows,2023,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+GTFP: Network Fault Prediction Based on Graph and Time Series,2024,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Analysis of Power Transformer Maintenance for Improved Reliability and Cost Efficiency: A Case Study in South Africa,2024,Transformer,Other,1,0,1,1,0,0,0,3,Medium
+CNN - Based Priority Prediction of Bug Reports,2021,NLP,Prediction,1,0,1,0,1,0,0,3,Medium
+Defect Diagnosis Method of Main Transformer Based on Operation and Maintenance Text Mining,2020,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Automatic Bug Triaging Process: An Enhanced Machine Learning Approach through Large Language Models,2024,LLM,Other,1,0,1,0,0,0,0,2,Low
+NACL: A General and Effective KV Cache Eviction Framework for LLMs at Inference Time,2024,LLM,Other,1,0,0,0,1,0,0,2,Low
+Reliable Online Log Parsing using Large Language Models with Retrieval-Augmented Generation,2024,LLM,Anomaly Detection,1,0,0,1,1,0,1,4,Medium
+CLDTLog: System Log Anomaly Detection Method Based on Contrastive Learning and Dual Objective Tasks,2023,Transformer,Anomaly Detection,1,1,1,1,0,1,0,5,High
+The Influence of Leaderboard and Trial Space on Large Language Model Popularity,2024,LLM,Other,1,0,0,0,0,0,0,1,Low
+Knowledge Graph Construction Based on a Joint Model for Equipment Maintenance,2023,Transformer,Decision Support,1,0,1,0,1,0,1,4,Medium
+Bushing Anomaly Detection: An Initial Assessment,2022,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+LogContrast: Log-based Anomaly Detection Using BERT and Contrastive Learning,2024,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Machine Learning Model for Transformer Health Monitoring and Fault Detection,2023,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Automated Intention Mining with Comparatively Fine-tuning BERT,2021,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Research on the Intelligent Park Energy Control Platform Based on LLM,2024,LLM,Prediction,1,0,1,0,1,0,0,3,Medium
+Text Mining and Fault Risk Identification in Power Transformers Based on Deep Semantic Learning,2024,Transformer,Fault Detection,1,0,1,1,0,0,1,4,Medium
+Software bug severity and priority prediction using SMOTE and intuitionistic fuzzy similarity measure[Formula presented],2024,NLP,Prediction,1,0,1,0,1,1,0,4,Medium
+Local Search-based Approach for Cost-effective Job Assignment on Large Language Models,2024,LLM,Other,1,0,1,1,1,0,0,4,Medium
+Analysis of the Fault Causes in a 132 kV-180 MVA Transformer: A Real-Life Case Study,2022,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Research on the Named Entity Recognition for Rail Fault Text Based on Distant Supervision,2023,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Series Arc Fault Detection in Low Voltage Distribution System with Signal Processing and Machine Learning Approach,2021,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Development on Asset Management System for Distribution Power Transformers,2021,Transformer,Other,1,0,0,0,1,0,0,2,Low
+An Anomaly Detection Method for Provincial-side Base Operation Logs Based on VAE and Transformer,2024,Transformer,Anomaly Detection,1,0,1,1,1,0,0,4,Medium
+Few-Shot Issue Report Classification with Adapters,2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Fault Text Classification of Rotating Machine Based BERT,2021,Transformer,Fault Detection,1,0,1,0,1,1,0,4,Medium
+Research on Recommended Technology of Power Transformer Disposal Case based on Knowledge Graph,2023,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+MLog: Mogrifier LSTM-Based Log Anomaly Detection Approach Using Semantic Representation,2023,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Representation and Extraction of Physics Knowledge Based on Knowledge Graph and Embedding-Combined Text Classification for Cooperative Learning,2022,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Gutenbrain: An Architecture for Equipment Technical Attributes Extraction from Piping & Instrumentation Diagrams,2022,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Distribution Transformer Fault Data Based on One-hot Coded Word Vector Knowledge Graph Construction Study,2024,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+FullSight: A Feasible Intelligent and Collaborative Framework for Service Function Chains Failure Detection,2022,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+BERT based severity prediction of bug reports for the maintenance of mobile applications,2024,Transformer,Prediction,1,0,1,0,0,0,0,2,Low
+BERT- and TF-IDF-based feature extraction for long-lived bug prediction in FLOSS: A comparative study,2023,Transformer,Prediction,1,0,1,0,1,0,1,4,Medium
+Bidirectional Mapping RTE for Fault Knowledge Graph Construction,2023,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Learning Representations on Logs for AIOps,2023,LLM,Fault Detection,1,0,0,0,1,0,0,2,Low
+Simulation of an Ultrafast Charging Station Operating in Steady State,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Enhancing Software Requirements Classification with Semisupervised GAN-BERT Technique,2024,Transformer,Fault Detection,1,0,0,0,1,1,0,3,Medium
+MacBERT classification model of memory attention mechanism and its application to the power system of EAST neutral beam injection facility,2023,Transformer,Other,1,0,0,0,1,0,0,2,Low
+"Using a Nearest-Neighbour, BERT-Based Approach for Scalable Clone Detection",2022,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+HVDC Circuit Breakers: A Comprehensive Review,2021,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Development of a Stationary System for Monitoring and Localization of Transformer Faults,2021,Transformer,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Dialog summarization for software collaborative platform via tuning pre-trained models,2023,Transformer,Text Summarization,1,0,1,0,1,0,0,3,Medium
+Deep Learning-Based Joint Extraction Model of Entity Relationships for Cloud Operations Knowledge Graph,2023,Transformer,Decision Support,1,0,1,0,1,0,0,3,Medium
+Exploring the influence of focal loss on transformer models for imbalanced maintenance data in industry 4.0,2021,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Intelligent Fault Diagnostic Model for Industrial Equipment Based on Multimodal Knowledge Graph,2023,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Research on Intelligent Matching Technology of Power Grid Dispatching Automation Emergency Plan Based on Large Model and Small Sample LoRA Fine-Tuning Algorithm,2024,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Distributed Systems Anomaly Detection Based on Log,2021,Transformer,Anomaly Detection,1,0,0,1,0,0,0,2,Low
+Mixed Initiative Approach for Reliable Tagging of Maintenance Records with Machine Learning,2022,NLP,Prediction,1,0,1,1,0,0,1,4,Medium
+NLP-based insights discovery for industrial asset and service improvement: An analysis of maintenance reports,2022,NLP,Other,1,0,1,0,0,0,1,3,Medium
+MEMS hydrogen gas sensor for in-situ monitoring of hydrogen gas in transformer oil,2021,Transformer,Other,1,0,0,0,1,0,0,2,Low
+Power transformer fault identification based on improved BERT-wwm-ext-CNN,2023,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+White Box Testing Module for Evaluation of Transformers-Based DNNs,2024,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+The Effect of Text Ambiguity on creating Policy Knowledge Graphs,2021,NLP,Other,0,0,1,0,0,0,0,1,Low
+HitAnomaly: Hierarchical Transformers for Anomaly Detection in System Log,2020,Transformer,Anomaly Detection,1,0,0,1,1,0,0,3,Medium
+Knowledge Graph Construction for Fault Diagnosis of Aircraft Environmental Control System,2021,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+"A Novel Modular Converter-Transformer for AC/DC, DC/AC and DC/DC HV Applications",2024,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+MHlinker: Research on a Joint Extraction Method of Fault Entity Relationship for Mine Hoist,2023,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+A Lightweight Named Entity Recognition Method for Chinese Power Equipment Defect Text,2022,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Application of the maintenance data of transformers based on SimHash and Hamming distance algorithm,2020,Transformer,Prediction,1,0,0,0,1,0,0,2,Low
+Mining Method for Defect Texts in Substation Equipment Combining FP-Growth with Association Rules,2024,Transformer,Other,1,0,1,1,1,0,0,4,Medium
+Capbug-a framework for automatic bug categorization and prioritization using nlp and machine learning algorithms,2021,NLP,Decision Support,1,0,1,0,1,0,0,3,Medium
+Automated Knowledge Mining and Knowledge Graph Reasoning for Aircraft Engine Maintenance,2024,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Research on neural network-based fault diagnosis and prediction method for power communication equipment,2024,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+SToRM: Smart ticket resolution steps recommendation in facilities management,2023,Transformer,Text Summarization,1,0,1,1,1,0,1,5,High
+Data science for building energy efficiency: A comprehensive text-mining driven review of scientific literature,2021,NLP,Fault Detection,0,0,1,1,0,0,0,2,Low
+On evaluating single-phase tripping on distribution networks,2020,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+BERT-Log: Anomaly Detection for System Logs Based on Pre-trained Language Model,2022,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+NLP for Data Cleansing in DoD Maintenance Data: Case Study of Work Unit Code Correction for LAU-127,2022,NLP,Other,1,0,0,0,0,0,0,1,Low
+A Transfer Learning based Model for Knowledge Graph in Power Grid,2022,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Experimental realization of microcontroller based programmable miniature cost effective circuit breaker,2020,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A Dual Transformer Model for Intelligent Decision Support for Maintenance of Wind Turbines,2020,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+LogADCH: Hyperspheric-Based Log Message Anomaly Detection And Classification,2023,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Analysis of the Application of Feedback Filtering and Seq2Seq Model in English Grammar,2022,NLP,Fault Detection,1,0,1,0,0,0,0,2,Low
+Text Prompt Translation for Zero Shot Prediction under Lexical Constraint in Aviation Domain,2023,Transformer,Prediction,1,0,0,0,1,0,1,3,Medium
+Research on Substation Alarm Intelligent Handling Strategy Based on Image Recognition and NLP,2024,NLP,Anomaly Detection,0,0,1,0,0,0,0,1,Low
+Construction of Power Fault Knowledge Graph Based on Deep Learning,2022,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+An Effective Knowledge Mining Method for Compressor Fault Text Data Based on Large Language Model,2023,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Neural Network Approach to Dissolved Gas Analysis for Fault Analysis in Power Transformers,2022,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Parameter-Efficient Log Anomaly Detection based on Pre-training model and LORA,2023,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+ItemSage: Learning Product Embeddings for Shopping Recommendations at Pinterest,2022,Transformer,Other,1,0,0,0,1,0,0,2,Low
+An Entity Recognition Approach of GIS Fault Text,2021,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A FRAMEWORK FOR DYNAMIC RISKS AND RESILIENCY ASSESSMENT OF CRITICAL INFRASTRUCTURE- A CASE STUDY ON POWER DISTRIBUTION TRANSFORMERS,2023,Transformer,Decision Support,1,0,0,0,1,0,0,2,Low
+Challenges and Opportunities in Integrating LLMs into Continuous Integration/Continuous Deployment (CI/CD) Pipelines,2024,LLM,Text Summarization,1,0,0,0,0,0,1,2,Low
+Condition Diagnosis of Composite Insulator Based on Knowledge Graph,2025,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Guardians of Grid Resilience: Real-World Lessons from Digital Relay Data in Indian Power Sector,2024,Transformer,Fault Detection,1,0,1,0,0,0,1,3,Medium
+Construction of Knowledge Graph for Air Compressor Fault Diagnosis Based on a Feature-Fusion RoBERTa-BiLSTM-CRF Model,2024,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Using Transformer-based Pre-trained Language Model for Automated Evaluation of Comments to Aid Software Maintenance,2022,LLM,Other,1,0,1,0,1,1,0,4,Medium
+Advancing predictive maintenance: a deep learning approach to sensor and event-log data fusion,2024,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+Distributed system anomaly detection using deep learning-based log analysis,2023,Transformer,Anomaly Detection,1,0,1,1,1,0,0,4,Medium
+Information Retrieval-Based Fault Localization for Concurrent Programs,2023,NLP,Fault Detection,1,0,1,1,1,0,1,5,High
+Lessons Learned and Practical Solutions for Equipment Health Management in the Chemical Industry,2024,NLP,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Representation and Extraction of Diesel Engine Maintenance Knowledge Graph with Bidirectional Relations Based on BERT and the Bi-LSTM-CRF Model,2021,Transformer,Other,1,0,0,0,1,0,0,2,Low
+Magic Markup: Maintaining Document-External Markup with an LLM,2024,LLM,Other,0,0,1,0,1,0,0,2,Low
+Utilizing Large Language Models for Hyper Knowledge Graph Construction in Mine Hoist Fault Analysis,2024,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+MNoR-BERT: multi-label classification of non-functional requirements using BERT,2023,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Assessment of Digital Twin Virtual-Real Connected Interaction Based on NLP,2023,NLP,Diagnosis,1,0,1,0,1,0,0,3,Medium
+Research on Intelligent Diagnosis of Substation Maintenance Events based on Text Data,2022,Transformer,Diagnosis,1,0,1,0,1,0,0,3,Medium
+SumLLaMA: Efficient Contrastive Representations and Fine-Tuned Adapters for Bug Report Summarization,2024,LLM,Text Summarization,1,0,1,0,1,0,0,3,Medium
+A Retrieval-Augmented Generation-Based Method for Aviation Accident Data Analysis,2024,LLM,Other,1,1,1,0,1,0,0,4,Medium
+Decision Method of Operation and Maintenance of CBTC System Based on Knowledge Graph,2023,Transformer,Decision Support,1,0,1,0,1,0,0,3,Medium
+Rationalism in the face of GPT hypes: Benchmarking the output of large language models against human expert-curated biomedical knowledge graphs,2024,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Automated Identification of Electrical Disturbance Waveforms within an Operational Smart Power Grid,2020,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Automatic Pantograph Health Status Report Generation Based on Dense Captioning,2022,Transformer,Decision Support,1,0,0,0,1,0,0,2,Low
+Construction and Reasoning Method of Fault Knowledge Graph with application of Engineering Machinery,2021,NLP,Fault Detection,1,0,1,1,0,1,0,4,Medium
+KGYM: A Platform and Dataset to Benchmark Large Language Models on Linux Kernel Crash Resolution,2024,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Crowdsourced Test Report Prioritization Based on Text Classification,2022,NLP,Fault Detection,1,0,1,0,1,0,0,3,Medium
+"Intelligent Substation Noise Monitoring System: Design, Implementation and Evaluation",2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Feature Extraction Using Kullback-Leibler Divergence for Long-Term Trend Analysis of PRPD Patterns of Cast Resin Transformer,2024,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+ADS-B Replay Attack Detection using Transformers,2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Types and Mechanisms of Condenser Transformer Bushing Failures,2023,Transformer,Other,1,0,0,0,0,0,0,1,Low
+A Text Generation Method Based on a Multimodal Knowledge Graph for Fault Diagnosis of Consumer Electronics,2024,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+SECONDARY WIRING CHECKS BY COMBINING SAWTOOTH POLARITY DETECTION AND VOLTAGE MEASUREMENT,2023,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+"Directional, multi-beam, and compact wavefront transformers based on 3-D near-zero refractive index metamaterial",2023,Transformer,Other,1,0,0,0,0,0,0,1,Low
+ContexLog: Non-Parsing Log Anomaly Detection With All Information Preservation and Enhanced Contextual Representation,2024,Transformer,Anomaly Detection,1,0,0,1,1,0,1,4,Medium
+Generating Troubleshooting Trees for Industrial Equipment using Large Language Models (LLM),2024,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Log Anomaly Detection method based on BERT model optimization,2022,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Framework for Mining and Applying Alarm Rules Based on LLM,2024,LLM,Other,1,0,1,1,1,0,0,4,Medium
+Positive-and zero-sequence impedance estimation of YNyn0+d-connected main power transformers in wind power applications,2021,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Winding deformation classification in a power transformer based on the time-frequency image of frequency response analysis using Hilbert-Huang transform and evidence theory,2021,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+IoT based Monitoring and Control of Faults in Power Distribution Transformers,2020,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Relationship Extraction of Bushing Failure from Chinese Corpus Based on BERT-FC Model,2023,Transformer,Diagnosis,1,0,1,0,1,0,0,3,Medium
+An Empirical Study of the Effectiveness of an Ensemble of Stand-Alone Sentiment Detection Tools for Software Engineering Datasets,2022,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Autonomous Detection and Assessment of Indoor Building Defects Using Multimodal Learning and GPT,2024,LLM,Prediction,1,0,0,0,1,0,0,2,Low
+Research on Transformer Fault Diagnosis System Based on Knowledge Graph,2023,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Using Natural Language Processing for Programming Language Code Classification with Multinomial Naive Bayes,2023,NLP,Other,1,0,1,0,0,0,0,2,Low
+CANBLWO: A Novel Hybrid Approach for Semantic Text Generation,2024,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Application and Comparative Analysis of Fuzzy Inference System for Transformer Fault Diagnosis with Dissolved Gases in Oil,2021,Transformer,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Improvement of Transformer Fault Diagnosis using Fuzzy Rule and Decision Tree Based on Dissolved Gas Analysis,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Toward an Effective Bug Triage System Using Transformers to Add New Developers,2022,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+CPLS: Optimizing the Assignment of LLM Queries,2024,LLM,Other,1,0,1,1,1,0,0,4,Medium
+Construction of transformer substation fault knowledge graph based on a depth learning algorithm,2023,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Leveraging Large Language Models and BERT for Log Parsing and Anomaly Detection,2024,LLM,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Research and Design of Fault Inspection Instrument for Power Metering Device in System Substation,2023,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Semantic feature learning for software defect prediction from source code and external knowledge,2023,Transformer,Prediction,1,0,0,0,1,0,0,2,Low
+Analysis Report of A Phase CVT Fault in 220kV Auxiliary Section i of 500kV Substation,2021,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Linking In-context Learning in Transformers to Human Episodic Memory,2024,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Research on Matching Texts of Grid Equipment Defects with Technical Supervision Regulations Based on BERT,2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Duplicate Bug Report Detection by Using Sentence Embedding and Fine-tuning,2021,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+LogBlock: An Anomaly Detection Method on Permissioned Blockchain based on Log-Block Sequence,2022,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Automatic Classification of Interactive Texts in Design Thinking,2023,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Gassing tendency of fresh and aged mineral oil and ester fluids under electrical and thermal fault conditions,2020,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Research and application of power transformer technical standard retrieval algorithm based on knowledge graph,2022,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A Novel Saturation Protection Scheme Based on DC Component Estimation for Converter Transformer,2020,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Antennas Comparison Applied to Detect Partial Discharges Coupled via Dielectric Window and Oil Valve in Power Transformers,2022,Transformer,Other,1,0,0,1,0,0,0,2,Low
+Fostering Synergy: Exploring the Intersection of Operations and Human Resources Management through an RF-SVM Approach,2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Transformer Fault-based Named Entity Recognition Method,2024,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Infrared Image Recognition and Classification of Typical Electrical Equipment in Substation Based on YOLOv5,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Ontology-integrated tuning of large language model for intelligent maintenance,2024,LLM,Other,1,0,0,0,1,0,0,2,Low
+Improvement of operation and maintenance efficiency of power transformers based on knowledge graphs,2024,Transformer,Decision Support,1,0,1,0,1,0,1,4,Medium
+Fine-Tuning BERT-based Language Models for Duplicate Trouble Report Retrieval,2022,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+A GAN-Bert Based Fault Diagnosis Model for CBTC Data Communication Systems Using Edge-to-edge Collaboration Training,2022,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Research on Fault Diagnosis Method of Power Transformer Based on Graph Neural Network,2021,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Comparative Study of Transformer-Based Neural Text Representation Techniques on Bug Triaging,2023,LLM,Other,1,0,1,0,1,0,0,3,Medium
+"Frequency Domain Measurements for Diagnosis of Power Transformers: Experiences from Australia, Malaysia, Sri Lanka and UK",2021,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+MaintIE: A Fine-Grained Annotation Schema and Benchmark for Information Extraction from Maintenance Short Texts,2024,NLP,Decision Support,1,0,1,0,1,0,0,3,Medium
+Analysis and research on abnormal causes of lightning impulse test of 500kV transformer,2022,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Arc-Fault Detection method with Saturated Current Transformer,2022,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Siamese Network Based Reasoning and Generating Method of Power Equipment Maintenance Strategy Considering Textual Symmetry and Attention,2023,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Predicting the objective and priority of issue reports in software repositories,2022,Transformer,Prediction,1,0,1,0,1,0,0,3,Medium
+Development of a Commercial Airplane Certification AI Digital Assistant,2024,LLM,Other,1,0,1,0,0,0,0,2,Low
+SeTransformer: A Transformer-Based Code Semantic Parser for Code Comment Generation,2023,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Impact of Misalignment of Voltage Transformers on Transformers Performance in Mellitah Complex - Case Study,2023,Transformer,Fault Detection,1,0,0,0,0,0,1,2,Low
+A Bi-Transformer Networks for the KKS Generation Algorithm of the Power Plant Designation System,2024,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+Exploring bridge maintenance knowledge graph by leveraging GrapshSAGE and text encoding,2024,LLM,Prediction,1,0,0,0,1,0,1,3,Medium
+"Asynchronous Self-stabilization Made Fast, Simple, and Energy-efficient",2024,Transformer,Fault Detection,1,0,0,0,0,0,1,2,Low
+Failure Detection Using Semantic Analysis and Attention-Based Classifier Model for IT Infrastructure Log Data,2023,Transformer,Anomaly Detection,1,1,0,1,0,0,0,3,Medium
+Selective Auto-Reclosing of Mixed Circuits Based on Multi-Zone Differential Protection Principle and Distributed Sensing,2023,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Improved Prioritization of Software Development Demands in Turkish With Deep Learning-Based NLP,2022,NLP,Other,1,0,1,0,1,0,0,3,Medium
+Risk Assessment in Power Engineering Designs: Utilizing LLMs for Failure Mode Analysis,2024,LLM,Other,1,0,1,0,0,0,0,2,Low
+Systematic Analysis of Defect-Specific Code Abstraction for Neural Program Repair,2022,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+DiagAgent: An Agent Framework for Power Equipment Fault Diagnosis by Integrating RAG and MCP Tools,2024,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Monitoring and Diagnosis of Electrical Equipment by Infrared Thermography,2022,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Evaluation of Context-Aware Language Models and Experts for Effort Estimation of Software Maintenance Issues,2022,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Status Monitoring and Full Lifecycle Assessment of Power Equipment Based on the Integration of Edge Intelligence and Cloud Computing,2024,Transformer,Prediction,1,0,1,1,1,0,0,4,Medium
+Analysis and relevance of service reports to extend predictive maintenance of large-scale plants,2022,NLP,Fault Detection,0,0,1,1,1,0,0,3,Medium
+Natural Language Processing for systems engineering: Automatic generation of Systems Modelling Language diagrams,2023,NLP,Other,1,0,1,0,1,0,0,3,Medium
+Power System Knowledge Graph Construction and Fault Disposal Contingency Plan Generation Based on Human-in-the-loop,2023,Transformer,Fault Detection,1,0,0,0,1,1,0,3,Medium
+Knowledge Base Question Answering for Intelligent Maintenance of Power Plants,2021,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Few-shot Classification of Radar Equipment Fault Based on TF-IDF Feature Date Augmentation and BERT,2021,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Optimizing Prioritization of Crowdsourced Test Reports of Web Applications through Image-to-Text Conversion,2024,NLP,Fault Detection,1,0,1,1,1,0,0,4,Medium
+On Improving Management of Duplicate Video-Based Bug Reports,2024,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Abuse Reporting System,2024,NLP,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Kullback-Leibler divergence based differential protection scheme for shunt compensated transmission line,2021,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Improving Design Concepts for Overtemperature System Protection of Transformer Through Analysis of System Events Following an Accident,2024,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Nature-Based Prediction Model of Bug Reports Based on Ensemble Machine Learning Model,2023,NLP,Prediction,1,0,1,0,1,0,0,3,Medium
+Named Entity Recognition in Subway Train Onboard Equipment Maintenance Texts,2024,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Pretrained Large Models in Telecommunications: A Survey of Technologies and Applications,2024,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+SevPredict: Exploring the Potential of Large Language Models in Software Maintenance,2024,LLM,Prediction,1,0,1,0,1,0,0,3,Medium
+Mo-doped h-BN Monolayer as a Novel Sensor for Online Monitoring of Insulation Degradation,2022,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Contrastive Learning for Anomaly Detection in Power Distribution Monitoring Images Using Text- Induced Image Augmentation,2024,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+DevRanker: An Effective Approach to Rank Developers for Bug Report Assignment,2022,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Research on a Fault Diagnosis Method for the Braking Control System of an Electric Multiple Unit Based on Deep Learning Integration,2024,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Analysis Method of Transformer Quality Event Feature Label Based on BERT,2021,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+Fault Diagnosis of Oil-Immersed Power Transformers Using SVM and Logarithmic Arctangent Transform,2022,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Using deep learning for selenium web UI functional tests: A case-study with e-commerce applications,2023,NLP,Fault Detection,1,0,0,0,1,0,0,2,Low
+LogGD: Detecting Anomalies from System Logs with Graph Neural Networks,2022,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Application of NLP Technology in the Information Extraction of Bridge Management and Maintenance Documents,2022,NLP,Decision Support,1,0,1,1,0,0,0,3,Medium
+Using Machine Learning to Extract and Normalize Historic Maintenance Data from Work Descriptions,2023,NLP,Other,1,0,1,0,1,0,0,3,Medium
+Compressor Fault Diagnosis Knowledge: A Benchmark Dataset for Knowledge Extraction from Maintenance Log Sheets Based on Sequence Labeling,2021,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Logformer: Cascaded Transformer for System Log Anomaly Detection,2023,Transformer,Anomaly Detection,1,1,1,1,0,0,0,4,Medium
+Few-shot Learning for Plastic Bearing Fault Diagnosis - An Integrated Image Processing and NLP Approach,2023,NLP,Fault Detection,1,0,1,1,0,0,1,4,Medium
+A Chinese power text classification algorithm based on deep active learning,2024,Transformer,Fault Detection,1,0,1,1,1,1,0,5,High
+Machine-learning based Text Entity Exaction Method for Power System Transformer Maintenance,2023,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Electric Power System Text Information Mining and Analysis Algorithm Combined with Natural Language Processing,2024,NLP,Fault Detection,0,0,1,0,1,0,0,2,Low
+Fine-Grained Bug Localization Based on Rich Context using Attention Tree-GRU,2024,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A Computational Framework for Effective Representation and Extraction of Knowledge Graph for Power Plant Maintenance and Overhaul,2023,Transformer,Other,1,0,0,0,1,0,1,3,Medium
+EP-BERTGCN: A Simple but Effective Power Equipment Fault Recognition Method,2022,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Research on mining of transmission grid assets of heterogeneous system based on digital twin,2020,Transformer,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Exploring best-matched embedding model and classifier for charging-pile fault diagnosis,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Influence of Data Balancing on Transformer DGA Fault Classification With Machine Learning Algorithms,2023,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+"Beyond Transformers: fault type detection in maintenance tickets with Kernel Methods, Boost Decision Trees and Neural Networks",2022,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Applying AI to Reduce Software Testing Defects' Rejection,2024,Transformer,Fault Detection,1,0,1,0,0,0,1,3,Medium
+LambdaKG: A Library for Pre-trained Language Model-Based Knowledge Graph Embeddings,2023,LLM,Other,1,0,0,0,0,0,0,1,Low
+Diagnosis and Elimination of an Overheating Fault for Valve-Side Structure in Converter Transformers,2022,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+APPLICATION OF NATURAL LANGUAGE PROCESSING FOR AIRCRAFT DEFECT TRACKING IN MAINTENANCE OPERATIONS,2024,NLP,Decision Support,0,0,1,0,0,0,0,1,Low
+Research and application of knowledge graph construction technology in the field of intelligent operation inspection of power transformer equipment,2023,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Automatic Generation of Test Cases based on Bug Reports: A Feasibility Study with Large Language Models,2024,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Differential Characteristics of Dissolved Acetylene Gas Threshold Value in Transformer Oil,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Improving Multilingual Neural Machine Translation System for Indic Languages,2023,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Application of Large Model Technology Based on Prompt Generation and Data Insights in Power System Data Analysis,2024,LLM,Fault Detection,1,0,0,1,0,0,0,2,Low
+Towards Log-driven Testing through Transformers: A Preliminary Study,2024,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+An NLP-based Tool for Software Artifacts Analysis,2021,NLP,Other,1,0,1,1,1,0,0,4,Medium
+Advanced Log Analysis for Operations at Paranal Observatory,2024,Transformer,Other,1,0,1,0,0,0,0,2,Low
+A BERT-based Framework for Production Line Fault Maintenance Knowledge Graph Construction,2023,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Harmonic Analysis of Renewables and Electric Vehicle Penetrated Distribution System,2023,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Using deep learning to value free-form text data for predictive maintenance,2022,Transformer,Prediction,1,0,1,1,0,0,0,3,Medium
+Automatic software vulnerability classification by extracting vulnerability triggers,2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Research on Intelligent Integrated Test Device for Power Transformer Based on Mobile Terminal,2023,Transformer,Other,1,0,1,0,0,0,0,2,Low
+LogBASA: Log Anomaly Detection Based on System Behavior Analysis and Global Semantic Awareness,2023,Transformer,Fault Detection,1,1,1,1,1,0,0,5,High
+Ratchet: Retrieval Augmented Transformer for Program Repair,2024,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Multiagent based fault localisation and service restoration in Tanzanian secondary distribution network,2021,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Large Language Model Empowered by Domain-Specific Knowledge Base for Industrial Equipment Operation and Maintenance,2023,LLM,Other,1,0,1,1,1,1,1,6,High
+Sentence embedding and fine-tuning to automatically identify duplicate bugs,2023,Transformer,Other,1,0,0,0,1,0,1,3,Medium
+Automated summarization of bug reports to speed-up software development/maintenance process by using natural language processing (NLP),2020,NLP,Text Summarization,0,0,1,0,0,0,0,1,Low
+Investigation of Log Periodic Dipole Array Printed Antenna for Recognizing Incipient Discharges in Power Transformer,2021,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Effect of Load Variation on Power Transformer Clamping Pressure in a Test Rig,2024,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+ENSIGHTS: Intelligent Monitoring of Electric Power Transmission Assets,2022,Transformer,Other,1,0,1,0,1,1,0,4,Medium
+Enhancing Bug Localization Using Phase-Based Approach,2023,Transformer,Text Summarization,1,0,1,0,1,0,0,3,Medium
+Enhancing aviation safety and mitigating accidents: A study on aviation safety hazard identification,2024,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Fault Diagnosis Method of Power Transformer Based on Historical Case,2024,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Condition Assessment of Highway Bridges Using Textual Data and Natural Language Processing- (NLP-) Based Machine Learning Models,2023,NLP,Prediction,0,0,1,0,0,0,0,1,Low
+Towards Prescriptive Risk Assessment: Utilizing Data Science to Model and Predict Top Degraders in Aircraft,2021,NLP,Decision Support,1,0,1,0,0,0,0,2,Low
+CBR-Based Decision Support System for Maintenance Text Using NLP for an Aviation Case Study,2022,Transformer,Prediction,1,1,1,1,1,0,0,5,High
+Multimodal Pre-trained Model for Enhanced Transformer Health Assessment and Automated Fault Diagnosis,2024,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+PoSBert: Log Classification via Modified Bert Based on Part-of-Speech Weight,2022,Transformer,Anomaly Detection,1,0,1,0,1,0,1,4,Medium
+Adaptive AI for Real-Time User Prompt Correction in Conversational Systems,2024,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+The Study of Knowledge Graph Framework for Faults Disposal of Power Transformer,2022,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Fuzzy logic system based on dissolved gas analysis and furan analysis for power transformer fault diagnosis,2019,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Three-dimensional vibration analysis of singlephase Transformer winding under inter-disc fault,2017,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Consolidating learning in power systems: Virtual reality applied to the study of the operation of electric power transformers,2015,Transformer,Other,1,0,1,0,0,0,1,3,Medium
+Development of a benchmark for the interpretation of transformer frequency response analysis results,2015,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Pipeline for machine reading of unstructured maintenance work order records,2020,NLP,Other,1,0,1,1,1,0,0,4,Medium
+Event - Based Quadripartite Representation of the Power Operation Text,2020,NLP,Other,0,0,1,0,0,0,0,1,Low
+Analytical Condition Monitoring System for Liquid-Immersed Transformers,2018,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+Improving spare part search for maintenance services using topic modelling,2020,NLP,Decision Support,0,0,1,1,1,0,1,4,Medium
+Development of Dissolved Gas Analysis Analyzing Program using Visual Studio Program,2019,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+A simple NLP-based approach to support onboarding and retention in open source communities,2019,NLP,Decision Support,1,0,1,0,1,0,0,3,Medium
+On Machine Learning Apporaches towards Dissolved Gases Analyses of Power Transformer Oil Chromatography,2019,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Design guidelines for safer low-voltage distribution systems Part II: Motor circuits,2015,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Research on online monitoring of converter transformer bushing based on multi-sensor fusion technology,2020,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Development of open (Broken) conductor detection system for high resistivity areas,2018,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Enhancement of Slovenian Electricity Transmission System Resilience spurred by experience and new approach,2018,Transformer,Decision Support,1,0,1,1,1,0,0,4,Medium
+A new condition assessment method for distribution transformers based on operation data and record text mining technique,2016,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Integration of electrical data and transformer gas analysis for full asset monitoring,2018,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+MgB2-based superconductors for fault current limiters,2017,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+A new efficient error control algorithm for wireless sensor networks in smart grid,2019,Transformer,Other,1,0,0,0,1,0,0,2,Low
+Analysis of Short-Circuit Current Characteristics and Its Distribution of Artificial Grounding Faults on DC Transmission Lines,2018,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Frequency response test of MV inductive voltage transformers for power quality applications,2020,Transformer,Other,1,0,0,0,0,0,0,1,Low
+Automatic term extraction in technical domain using part-of-speech and common-word features,2018,LLM,Other,0,0,0,0,0,0,0,0,Low
+A current story - When primary met secondary,2017,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Evaluation of long- and short-interruptions indices of power supply in the Czech Republic,2017,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Using BERT to Predict Bug-Fixing Time,2020,Transformer,Prediction,1,0,1,0,1,0,0,3,Medium
+IoT based prediction for industrial ecosystem,2019,NLP,Prediction,1,0,1,0,0,0,1,3,Medium
+Fabrication and characterization of hydrogen sensor based on hierarchical pine-needle shape SnO2 nanostructures,2015,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Design of electrical power supply system in a typical petroleum refinery,2017,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Development of hydrogen sensors based on fiber Bragg grating with a palladium foil for online dissolved gas analysis in transformers,2017,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+System fault test of SiC device applied 6.6kV transformerless D-STATCOM,2015,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+A Neural Model for Generating Natural Language Summaries of Program Subroutines,2019,NLP,Text Summarization,0,0,1,0,1,0,0,2,Low
+Engineering data management using artificial intelligence,2019,NLP,Other,1,0,1,0,1,0,0,3,Medium
+Search coil based condition monitoring technique for internal faults in converter transformer,2019,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Hierarchy evaluation method for power transformer condition based on fuzzy and grey clustering analysis,2017,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Performance evaluation of dissolved gas analysis techniques against measurement errors,2017,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+A Smart IEC 61850 Merging Unit for Impending Fault Detection in Transformers,2018,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Diagnosis of Power Transformer Oil Using KNN and Nave Bayes Classifiers,2018,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Shunt capacitor banks online monitoring using a superimposed reactance method,2018,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Virtual reality applied to the study of the integration of transformers in substations of power systems,2015,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Sishui No.2 main transformer winding fault analysis,2018,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Optimized hybrid approach for topic search using log likelihood and RV coefficient,2018,NLP,Other,0,0,1,0,1,0,0,2,Low
+New method of capacitors failure detection and location in shunt capacitor banks,2018,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Time-Frequency Analysis for the Interpretation of FRA Measurements,2016,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+Detection of hydrogen at room temperature based on Au@rGO composites chemical sensor,2016,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Network approach for visualizing the evolution of the research of cross-lingual semantic similarity,2020,NLP,Other,1,0,1,0,0,0,0,2,Low
+Relationship Maintenance in Software Language Repositories,2017,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Association Rule Mining from Failure Analysis Test Reports of Transformers,2020,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+High-speed generator-transformer unit backup protection scheme,2016,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Dielectric response analysis and diagnosis of oil-filled power transformers: Calculation of paper moisture in power transformer,2016,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Long-Term Monitoring for Track Slab in High-Speed Rail via Vision Sensing,2020,Transformer,Other,1,0,1,0,1,0,1,4,Medium
+Identification of the minimum detection of transformer bushing failure based on Frequency Response Analysis (FRA),2016,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Application of Natural Language Processing (NLP) and Text-Mining of Big-Data to Engineering-Procurement-Construction (EPC) Bid and Contract Documents,2020,NLP,Prediction,1,0,1,0,0,0,1,3,Medium
+"Fast and compact self-stabilizing verification, computation, and fault detection of an MST",2015,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Remote fault monitoring system of a transformer using GSM technology,2019,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+Tungsten oxide (WO3) micro balls composed of curly nanosheets for transformer fault gas diagnosis,2017,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Search Coil Based Online Diagnostics of Transformer Internal Faults,2017,Transformer,Fault Detection,1,0,0,1,1,0,0,3,Medium
+Influence of a tap changer position on the transformer's frequency response,2018,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Research on unstructured text data mining and fault classification based on RNN-LSTM with malfunction inspection report,2017,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Monitoring and diagnosis of electrical equipment using a web software. Health index and remaining lifetime estimation,2016,Transformer,Diagnosis,1,0,0,0,0,0,0,1,Low
+Hybrid datafication of maintenance logs from AI-assisted human tags,2017,NLP,Other,0,0,1,0,0,0,0,1,Low
+Hilbert huang transform based online differential relay algorithm for a shunt-compensated transmission line,2018,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Transformer Protection Evaluation Following Brazil's National System Operator Recommendations,2019,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Comparison of Two Denoising Techniques to Improve UHF Partial Discharge Localization,2020,Transformer,Other,1,0,1,0,0,0,0,2,Low
+Improving the life cycle management of power transformers transforming data to life,2015,Transformer,Fault Detection,1,0,0,1,0,0,0,2,Low
+Improved system based on ANFIS for determining the degree of polymerization,2020,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Winding turn-to-turn short-circuit diagnosis using FRA method: Sensitivity of measurement configuration,2019,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Dissolved gas analysis results in wind turbine transformers,2018,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Unwanted operation of differential protection function in T60 relays due to failures in CT/VT modules,2018,Transformer,Other,1,0,0,0,0,0,0,1,Low
+Adapting neural text classification for improved software categorization,2018,NLP,Other,0,0,0,0,1,0,0,1,Low
+Diagnosis of Power Transformer Oil Using PSO-SVM and KNN Classifiers,2018,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+XMILE-an expert system for maintenance learning from textual reports,2018,NLP,Fault Detection,0,0,1,0,0,0,0,1,Low
+Detection of Power Transformer Winding Faults using Orthogonal Wavelet Filter Bank,2018,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Real-time monitoring system of electrical quantities on ICT Centre building University of Lampung based on Embedded Single Board Computer BCM2835,2017,Transformer,Other,1,0,0,0,0,0,0,1,Low
+The use of artificial neural networks for extracting actions and actors from requirements document,2018,NLP,Other,1,0,1,1,0,0,0,3,Medium
+"Key Aspects in Modelling Transformers for Real Time Simulation: Open Phase, DC Bias and Internal Faults",2019,Transformer,Fault Detection,1,0,1,0,0,0,1,3,Medium
+A 15 kV SiC MOSFET gate drive with power over fiber based isolated power supply and comprehensive protection functions,2016,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+The Reliability and Maintainability Analysis of Transmission Transformers in South Africa,2018,Transformer,Other,1,0,0,0,0,0,0,1,Low
+Cyber-physical power system of micro smart grid on the base of transformer substation 7000kVA,2018,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Fast procedure for characterization of voltage sag for medium voltage (MV) distribution network without online monitoring using fault and regression analyses,2017,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Fault-swing discrimination using Hilbert-Huang transform integrated discrete teager energy operator,2018,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Simulations of open phase faults for generating station auxiliary transformers using EMTP,2018,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Using Data from SCADA for Centralized Transformer Monitoring Applications,2017,Transformer,Other,1,0,0,0,0,0,0,1,Low
+A Gate Drive with Power over Fiber-Based Isolated Power Supply and Comprehensive Protection Functions for 15-kV SiC MOSFET,2016,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Towards an accurate prediction of the question quality on stack overflow using a deep-learning-based NLP approach,2019,NLP,Prediction,1,0,1,0,0,0,0,2,Low
+Doping effects of ZnO quantum dots on the sensitive and selective detection of acetylene for dissolved-gas analysis applications of transformer oil,2019,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Substation transformer failure analysis through text mining,2019,Transformer,Other,1,0,0,0,0,0,1,2,Low
+VOLTAGE REGULATED DISTRIBUTION TRANSFORMER WITH NEW VACUUM OLTC,2020,Transformer,Other,1,0,0,0,0,0,0,1,Low
+Multi-modal Large Language Model for Fault Diagnosis in Mechanical Equipment,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Gearbox Fault Diagnosis Based on Multi - Source Information Fusion,2025,Transformer,Fault Detection,1,1,0,1,1,0,1,5,High
+A Large Language Model-Driven Framework for Automated Knowledge Graph Construction for Aircraft Fault Diagnosis,2025,LLM,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Dynamic Update Mechanism of HVDC Enterprise Knowledge Platform Based on Large Language Model,2025,LLM,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Knowledge Graph Construction and Decision Support Towards Transformer Fault Maintenance,2021,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Research on Relation Extraction in the Field of Aviation Electrical Fault Diagnosis,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Dual-Stage Retrieval-Augmented Knowledge Generation Approach for Intelligent Power Operation and Maintenance,2025,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Fault Log Text Classification Using Natural Language Processing And Machine Learning For Decision Support,2022,NLP,Fault Detection,1,0,1,0,1,0,0,3,Medium
+FUSE74 : Unified Fault Code of Heterogeneous Equipment for LLM-Based Health Management,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Research on Intelligent Diagnosis of Dissolved Gas in Transformer Oil Using XGBoost Algorithm,2024,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Construction of Knowledge Graph of Substation Main Equipment Based on LLM,2024,LLM,Fault Detection,0,0,1,1,1,0,0,3,Medium
+Research on Anomaly Detection and Equipment Fault Diagnosis Methods of Power Big Data Based on Deep Neural Network,2026,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+A dynamic evolution construction method of transformer fault mechanism knowledge graph based on PLM-DyGNN,2025,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Fault Diagnosis of Transformers Based on Gbdt Method,2025,Transformer,Fault Detection,1,0,1,1,1,0,1,5,High
+An Intelligent System for Predictive Maintenance and Automated Troubleshooting in Laboratory Environments,2025,NLP,Fault Detection,1,0,1,1,0,0,0,3,Medium
+BERT-based intelligent text record mining for risk analysis of power system equipment,2023,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+A Methodology for Diagnosing Faults in Oil-Immersed Power Transformers Based on Minimizing the Maintenance Cost,2020,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Online Knowledge Fusion Method for Fault Diagnosis of Power Plant Equipment,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Research on LeakGAN-Based Text Augmentation Technology for Transformer State Assessment,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Research on Fault Entity Relationship Construction and Fault Reasoning Algorithm of Substation Main Equipment with Adversarial Training,2023,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Ensemble Learning with N-Gram Features for Enhanced Fault Diagnosis Through Maintenance Reports,2025,NLP,Fault Detection,1,0,1,1,1,0,1,5,High
+Adaptive BERT-CNN Model for Efficient Maintenance of Variable Length Reviews in Rating Prediction,2024,Transformer,Prediction,1,0,1,0,1,0,0,3,Medium
+AI-Driven Priority-Based Predictive Maintenance of Automotive Systems,2025,LLM,Prediction,1,0,1,1,0,0,1,4,Medium
+Overview of the Application of Natural Language Processing Technology in Distribution Network Operation,2024,NLP,Fault Detection,0,0,1,1,0,0,0,2,Low
+GridOnto: Knowledge Representation and Extraction for Fault Events in Power Grid,2023,Transformer,Fault Detection,1,0,1,0,0,0,0,2,Low
+Research on High-Sensitivity Pulsed Helium Ionization Detector for Rapid Analysis of Dissolved Gases in Transformer Oil,2025,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+A Information Extraction Method for Electromechanical Equipment Fault Diagnosis Knowledge Graphs Based on Deep Learning,2024,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+DGA-Driven Transformer Fault Prognosis Using Reinforcement Learning and Predictive Uncertainty Estimation,2026,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+AI-Driven Circuit Debugging: Leveraging Large Language Models for Automated Fault Detection and Diagnosis,2025,LLM,Fault Detection,1,0,0,1,1,0,0,3,Medium
+A Rapid Construction Method for a Knowledge Graph of Relay Protection Operation Management Based on Prompt Engineering,2025,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Home Broadband Maintenance and Installation Solution Leveraging LLM-Agent Technology,2025,LLM,Fault Detection,1,0,1,0,0,0,0,2,Low
+ERENET: A Terminology-Aware Joint Extraction Framework for Spacecraft Health Management Knowledge Graph Construction,2026,LLM,Fault Detection,1,0,1,0,0,0,0,2,Low
+Method for Constructing a Knowledge Graph of Main Substation Equipment Based on LLM,2026,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+A Knowledge Graph Construction Method for Substation Infrared Operation and Maintenance Data Retrieval and Statistical Analysis,2024,Transformer,Fault Detection,1,0,0,0,0,0,0,1,Low
+Interpretable Online Log Analysis Using Large Language Models with Prompt Strategies,2024,LLM,Prediction,1,0,0,1,1,0,0,3,Medium
+Automated Asset Onboarding: Synergistic Integration of Specialized Computer Vision and Large Language Models for Automated Asset Information Extraction,2025,LLM,Other,1,0,1,0,1,0,0,3,Medium
+Machine Learning–Driven Failure Prediction in Large-Scale Cloud Systems,2026,Transformer,Prediction,1,0,0,1,1,0,0,3,Medium
+BGformer: An Abnormal Event Detection Model For Distributed Software Operation And Maintenance Logs,2025,LLM,Fault Detection,1,1,1,1,1,0,0,5,High
+Research and Application of Intelligent Maintenance Methods for Bridges Based on Knowledge Graph,2023,NLP,Diagnosis,1,0,1,0,0,0,0,2,Low
+Named Entity Recognition for Smart Grid Operation and Inspection Domain using Attention Mechanism,2022,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Research on Transformer-Based Data Preprocessing and Multi-Label Classification for Power Communication Dispatch Data,2025,Transformer,Prediction,1,0,1,0,1,0,0,3,Medium
+Refining and adaption: multi-modal learning in wear debris analysis,2025,LLM,Fault Detection,1,0,1,1,1,1,1,6,High
+Integration of Normalizing Flows and Prototypical Networks for Few-Shot Early Fault Detection in Transformer,2025,Transformer,Fault Detection,1,0,1,1,1,1,1,6,High
+Bug Severity Prediction: A Comprehensive Review and Preliminary Results Using Pre-Trained Transformers,2026,Transformer,Prediction,1,0,0,0,1,1,0,3,Medium
+Short Circuit Fault at Delta Connection Induction Motor Using FRA Method: Experimental Analysis,2025,Transformer,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Early Warning Method for Road Construction Based on Natural Language Processing,2024,NLP,Other,0,0,1,0,0,0,0,1,Low
+Study on Vibration and Temperature Rise Characteristics of Power Transformers Based on Multiphysics Data Fusion Method,2025,Transformer,Fault Detection,1,0,1,1,0,0,0,3,Medium
+Let the Code Speak: Incorporating Program Dynamic State for Better Method-Level Fault Localization,2025,LLM,Fault Detection,1,0,0,1,1,0,1,4,Medium
+Research on Web System Anomaly Detection and Intelligent Operations Based on Log Modeling and Self-Supervised Learning,2025,Transformer,Diagnosis,1,0,1,1,1,0,1,5,High
+Topology-Aware Spatio-Temporal Graph Transformer for Predicting Smart Grid Failures,2026,Transformer,Prediction,1,0,1,1,1,1,0,5,High
+A Short Survey on Large Language Models' Application in Manufacturing Domain,2025,LLM,Decision Support,1,0,1,1,0,0,1,4,Medium
+Experimental Research on Visual UHF Positioning Technology of Space Discharge Sources Based on Electrical Transformer,2023,Transformer,Fault Detection,1,0,1,0,1,0,0,3,Medium
+Log Intelligent Knowledge Base Construction Method Based On Streaming Graph Fusion,2025,NLP,Fault Detection,1,1,1,1,1,0,0,5,High
+Advanced Healthcare System using Artificial Intelligence,2021,NLP,Prediction,1,0,1,0,1,0,0,3,Medium
+Implementation of Artificial Intelligence Chatbot in Semiconductor Manufacturing to Optimize Overall Equipment Effectiveness,2023,NLP,Decision Support,0,0,1,0,0,0,1,2,Low
+Defect Detection Method for Power Equipment Based on State Space Model,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Applying Deep Learning and Natural Language Processing in Cancer: A Survey,2021,NLP,Other,1,0,1,0,1,0,0,3,Medium
+Application of Natural Language Processing Methods to Automated Ontology Building for Domain-Dependent Information Acquisition,2025,NLP,Prediction,0,0,1,0,0,0,0,1,Low
+Advanced Photovoltaic Module Characterization: Using Image Transformers for Current–Voltage Curve Prediction From Electroluminescence Images,2025,Transformer,Prediction,1,0,0,1,0,0,0,2,Low
+Artificial Intelligence Algorithm in Intelligent Power Supply and Distribution Network Design System,2023,Transformer,Fault Detection,1,0,0,0,1,0,0,2,Low
+Research on Intelligent Defect Detection and Classification Method for Transmission Lines Based,2025,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Graph-Based Condition Assessment System for Power Transformers,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
+An Improved Distributed Computing Time-Series Short-term Load Forecasting Pipeline for MV Transmission Planning,2023,Transformer,Prediction,1,0,0,0,0,0,1,2,Low
+"Intelligent defect‑detection framework integrating a modified YOLO algorithm, a domain knowledge graph, and RAG‑enabled large language model",2026,LLM,Decision Support,1,0,0,0,0,0,1,2,Low
+Risk source identification and prevention for metro driven by large language models: A new approach to enhancing system reliability and safety,2026,Transformer,Other,1,0,1,1,0,0,0,3,Medium
+Multi-Agent Large Language Model-Based Decision Tree Analysis for Explainable Electric Vehicle Drive Motor Fault Diagnosis,2026,LLM,Fault Detection,1,0,1,1,1,0,0,4,Medium
+Optimizing field service operations with NLP and deep learning-based spare parts prediction,2026,Transformer,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Anomaly detection using case-based reasoning and representation learning: Application to industrial maintenance,2026,Transformer,Fault Detection,1,1,1,1,1,0,1,6,High
+Leveraging large language models for Human-Machine collaborative troubleshooting of complex industrial equipment faults,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+CausalKGPT: Industrial structure causal knowledge-enhanced large language model for cause analysis of quality problems in aerospace product manufacturing,2024,LLM,Other,1,0,1,0,1,0,1,4,Medium
+Graph-constrained association rule mining-based energy efficiency diagnosis method for HVAC systems with knowledge-enhanced large language model,2026,LLM,Diagnosis,1,0,1,1,1,0,0,4,Medium
+FD-LLM: Large language model for fault diagnosis of complex equipment,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Harnessing collective intelligence of multi-agent LLM systems for sensor failure reasoning in smart manufacturing,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Knowledge graph-driven fault diagnosis for aviation equipment: Integrating improved joint extraction with large language model,2026,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+Explainable Event Extraction in Knowledge-Based Maintenance,2025,Transformer,Prediction,1,0,1,0,1,0,1,4,Medium
+A Multi-Agent and synergistic Knowledge Graph retrieval-augmented generation framework for intelligent maintenance,2026,LLM,Fault Detection,1,0,1,0,1,0,1,4,Medium
+Unlocking maintenance insights in industrial text through semantic search,2024,LLM,Decision Support,1,0,1,0,1,0,1,4,Medium
+Graph RAG-based fault diagnosis for train bogies using knowledge graphs and large language model,2026,LLM,Fault Detection,1,0,1,1,1,1,1,6,High
+Large language model assisted fine-grained knowledge graph construction for robotic fault diagnosis,2025,LLM,Fault Detection,1,0,1,1,1,0,1,5,High
+FR-LLM: Multi-task large language model with signal-to-text encoding and adaptive optimization for joint fault diagnosis and RUL prediction,2026,LLM,Fault Detection,1,1,1,1,1,1,1,7,High
+Automated analysis and assignment of maintenance work orders using natural language processing,2024,NLP,Other,1,0,1,0,0,0,0,2,Low
+Industry 4.0 for smart transport systems: Foundations and applications,2025,LLM,Decision Support,0,0,0,1,0,0,1,2,Low
+Decomposing maintenance actions into sub-tasks using natural language processing: A case study in an Italian automotive company,2025,NLP,Other,1,0,1,1,0,0,0,3,Medium
+The use of Natural Language Processing (NLP) in aviation: A case study using BERT,2026,Transformer,Other,1,0,1,0,1,0,0,3,Medium
+Temporal knowledge graph fusion with neural ordinary differential equations for the predictive maintenance of electromechanical equipment,2025,Transformer,Fault Detection,1,0,1,1,1,0,0,4,Medium
